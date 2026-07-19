@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DFA Vending Machine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="machine">
+
+    <h1>DFA Vending Machine</h1>
+
+    <!-- ================= TOP DISPLAY ================= -->
+
+    <div class="top-display">
+        <div class="screen">
+            <h3>LCD DISPLAY</h3>
+            <div id="state">
+                Current State : q0
+            </div>
+            <hr>
+            <div id="trace">
+                Waiting for product selection...
+            </div>
+        </div>
+
+        <div class="history">
+            <h3>DFA Trace</h3><br>
+            <hr>
+            <div id="history">
+                Start State: q0
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MIDDLE OF MACHINE ================= -->
+
+    <div class="machine-middle">
+        <div class="left-side">
+            <!-- PRODUCT GLASS -->
+            <div class="products">
+                <div class="product">
+                    <div class="code">a</div>
+                    <img src="images/bigfoot.png" alt="Bigfoot">
+                    <h3>Bigfoot <br>J$500</h3>
+                    <button onclick="input('a')">
+                        SELECT a
+                    </button>
+
+                </div>
+
+                <div class="product">
+                    <div class="code">b</div>
+                    <img src="images/bananaChips.png" alt="Banana Chips">
+                    <h3>Banana Chips <br>J$1000</h3>
+                    <button onclick="input('b')">
+                        SELECT b
+                    </button>
+                </div>
+
+                <div class="product">
+                    <div class="code">c</div>
+                    <img src="images/pepperShrimp.png" alt="Pepper Shrimp">
+                    <h3>Pepper Shrimp<br>J$2000</h3>
+                    <button onclick="input('c')">
+                        SELECT c
+                    </button>
+
+                </div>
+
+            </div>
+
+                         
+            <!-- ================= DISPENSING SLOT ================= -->
+            <div class="slot">
+                <h3>Dispensing Slot</h3>
+                <div id="output">
+                    Empty
+                </div>
+            </div>
+        </div>
+
+            <!-- PAYMENT PANEL -->
+            <div class="payment-panel">
+                <h3>INSERT MONEY</h3>
+                <div class="bill-slot">
+                    BILL / COIN SLOT
+                </div>
+                <!-- <div class="money"> -->
+                    <div class="money">
+                        <button onclick="input('d')">
+                            <img src="images/100.jpg" alt="J$100">
+                            <span>d</span>
+                        </button>
+
+                        <button onclick="input('e')">
+                            <img src="images/500.jpg" alt="J$500">
+                            <span>e</span>
+                        </button>
+
+                        <button onclick="input('f')">
+                            <img src="images/1000.jpg" alt="J$1000">
+                            <span>f</span>
+                        </button>
+
+                        <button onclick="input('g')">
+                            <img src="images/2000.jpg" alt="J$2000">
+                            <span>g</span>
+                        </button>
+
+                        <button onclick="input('h')">
+                            <img src="images/5000.jpg" alt="J$5000">
+                            <span>h</span>
+                        </button>
+
+                    </div>
+
+                <!-- </div> -->
+
+                <div class="controls">
+                    <button class="cancel"
+                            onclick="input('i')">
+                        Refund
+                        <span class="alphabet">i</span>
+                    </button>
+                    <button class="reset"
+                            onclick="input('j')">
+                        Reset
+                        <span class="alphabet">j</span>
+                    </button>
+                </div>
+            </div>
+      
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
