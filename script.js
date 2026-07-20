@@ -8,6 +8,13 @@ q0:{
     a:"q1",
     b:"q2",
     c:"q3",
+    d:"q0",
+    e:"q0",
+    f:"q0",
+    g:"q0",
+    h:"q0",
+    i:"q0",
+    j:"q0"
 },
 
 q1:{
@@ -19,8 +26,8 @@ q1:{
     f:"q5",
     g:"q5",
     h:"q5",
-    i:"q6",
-    j:"q1"
+    i:"q8",
+    j:"q0"
 },
 
 q2:{
@@ -32,8 +39,8 @@ q2:{
     f:"q4",
     g:"q5",
     h:"q5",
-    i:"q6",
-    j:"q2"
+    i:"q8",
+    j:"q0"
 },
 
 q3:{
@@ -45,8 +52,8 @@ q3:{
     f:"q7",
     g:"q4",
     h:"q5",
-    i:"q6",
-    j:"q3"
+    i:"q8",
+    j:"q0"
 },
 
 q4:{
@@ -58,7 +65,7 @@ q4:{
     f:"q4",
     g:"q4",
     h:"q4",
-    i:"q4",
+    i:"q8",
     j:"q0"
 },
 
@@ -71,7 +78,7 @@ q5:{
     f:"q5",
     g:"q5",
     h:"q5",
-    i:"q5",
+    i:"q8",
     j:"q0"
 },
 
@@ -98,6 +105,18 @@ q7:{
     g:"q7",
     h:"q7",
     i:"q6",
+    j:"q6"
+},
+q8:{
+    a:"q8",
+    b:"q8",
+    c:"q8",
+    d:"q8",
+    e:"q8",
+    f:"q8",
+    g:"q8",
+    h:"q8",
+    i:"q8",
     j:"q0"
 }
 
@@ -157,6 +176,11 @@ break;
 case "q7":
 msg += "\n\nInsufficient Credit";
 document.getElementById("output").innerHTML="❌ Payment Rejected";
+break;
+
+case "q8":
+msg += "\n\nInvalid Transaction";
+document.getElementById("output").innerHTML="❌ Invalid Transaction";
 break;
 
 case "q0":
